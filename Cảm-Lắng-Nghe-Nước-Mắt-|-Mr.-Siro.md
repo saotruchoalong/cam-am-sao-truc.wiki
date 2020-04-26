@@ -9,8 +9,7 @@
 
 # **Cảm âm bài hát lắng nghe nước mắt sáo trúc | Bản chuẩn, full nốt, có lời**
 
-**## Verse **
-
+# **Verse**
 Buổi sáng hôm ấy, thấy em chợt khóc
 si do2 si do2, si la sol si
 Rồi vội vàng lau thật nhanh nước mắt
