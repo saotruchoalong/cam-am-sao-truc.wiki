@@ -9,11 +9,15 @@
 
 # **Cảm âm bài hát lắng nghe nước mắt sáo trúc | Bản chuẩn, full nốt, có lời**
 
-# **Verse**
+## **Verse**
 Buổi sáng hôm ấy, thấy em chợt khóc
+
 si do2 si do2, si la sol si
+
 Rồi vội vàng lau thật nhanh nước mắt
+
 do2 do2 do2 re2 do2 re2 mi2 mi2
+
 Vẫn biết ta đã sai, khi gặp nhau
 do2 do2 si do2, si la sol si
 Vì em, đã có người yêu
@@ -28,8 +32,7 @@ do2 do2 si do2 si, la sol si
 Dù anh, chẳng là ai
 sol la si sol la
 
-**## Chorus**
-
+## **Chorus**
 Nghẹn ngào giây phút ta chấp nhận sống không cần nhau
 sol do2 re2 mi2 re2 mi2 re2 mi2 do2 sol re2
 Chẳng khác chi trái đất này làm sao tồn tại, không có mặt trời
